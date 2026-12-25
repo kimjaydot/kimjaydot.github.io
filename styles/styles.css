@@ -1674,3 +1674,8 @@ button.contact-email {
     font-size: 26px;
   }
 }
+
+/* Keep the hidden attribute working on cards that set their own display */
+[hidden] {
+  display: none !important;
+}
